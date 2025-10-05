@@ -12,6 +12,7 @@ const albums = [
 
 function Albums() {
   return (
+    
     <div className="bg-[#0f0000] text-white">
       {/* Banner */}
       <div
@@ -19,10 +20,10 @@ function Albums() {
         style={{ backgroundImage: "url('https://t2.genius.com/unsafe/889x0/https%3A%2F%2Fimages.genius.com%2F5e65ca5c5984a878aec37bea9d3659b6.1000x1000x1.png')" }}
       >
         <div className="absolute inset-0 bg-red bg-opacity-75"></div>
-        <div className="relative px-6 md:px-12 text-start max-w-md top-1/2 -translate-y-1/2">
-          <h1 className="text-red-600 text-4xl font-bold mb-4">MERGIMSTAR</h1>
-          <p className="text-red-700 leading-relaxed">
-            Gramoz Aliu, known professionally as Mozzik, is a Kosovo-Albanian rapper and singer.
+        <div className="relative px-6 md:px-14 text-start max-w-md top-1/2 -translate-y-1/2">
+          <h1 className="text-red-600 text-5xl font-bold mb-4">SHQIPIFY</h1>
+          <p className="text-red-700 ">
+           Shqipify është një platformë unike shqiptare e krijuar për të mbështetur, promovuar dhe bashkuar reperët nga mbarë trojet shqiptare. Këtu artistët mund të ndajnë projektet e tyre, të lidhen me fansat dhe të ndërtojnë karrierën e tyre muzikore në një ambient të dedikuar për kulturën hip-hop.
           </p>
         </div>
       </div>
@@ -56,10 +57,29 @@ export default function App(){
   return(
     
     <Router>
-         <nav className="bg-black  bg-opacity-90 text-white  p-4 flex gap-6">
-        <Link to="mozzik" className="hover:text-blue-400">Mozzik</Link>
-        
-      </nav>
+         <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-[#0f0000]/70 text-white p-1 flex items-center justify-between shadow-lg">
+  {/* Logo */}
+
+  <Link to="/">
+    <img src="images/shqipify.png" alt="Shqipify Logo" className="w-20 h-auto cursor-pointer" />
+  </Link>
+ 
+  <ul className="flex gap-8">
+    <li><Link to="mozzik" className="hover:text-red-800 text-2xl font-bold transition-colors duration-200">  Mozzik</Link> </li>
+
+    <li>
+      <Link to="pint1" className="hover:text-red-800 font-bold text-2xl transition-colors duration-200">
+        Pint
+      </Link>
+    </li>
+    <li>
+      <Link to="mozzik" className="hover:text-red-800 font-bold text-2xl transition-colors duration-200">
+        Mozzik
+      </Link>
+    </li>
+  </ul>
+</nav>
+
 
       <Routes>
          <Route path="/" element={<Albums />} />
