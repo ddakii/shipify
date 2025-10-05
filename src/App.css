@@ -1,0 +1,265 @@
+*{
+    font-family: YouTube Sans, Roboto, Noto Naskh Arabic UI, Arial, sans-serif;
+margin: 0;
+width: 100%;
+color: white;
+}
+.hl{
+    width: 100%;
+    height: 700px;
+    position: absolute;
+    background-color:rgba(0, 0, 0, 0.653);
+}
+.main{
+    
+    background-image: url(https://t2.genius.com/unsafe/889x0/https%3A%2F%2Fimages.genius.com%2F5e65ca5c5984a878aec37bea9d3659b6.1000x1000x1.png);
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+
+.tx{
+    display: flex;
+    flex-direction: column;
+    justify-content:left;  
+    position: relative;
+    top: 460px;
+    align-items:left;
+   left: 70px;
+   color: white;
+}
+
+.tx p{
+    width: 600px;
+    color: rgba(229, 10, 10, 0.564);
+}
+.tx h1{
+    color: rgba(229, 10, 10, 0.564);
+}
+.contanier{
+    background-color: rgb(20, 18, 18);
+    height: 140vh;
+    display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.contanier h3{
+    margin-top: 70px;
+    margin-left: 300px;
+    color: rgba(229, 10, 10, 0.564);
+}
+.songs{
+    margin-top:90px;
+    width: 65%;
+    height: 400px;
+  margin-left: 16%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+ 
+}
+.songs1{
+    margin-top: 80px;
+    width: 65%;
+    height: 700px;
+   margin-left: 16%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+ 
+}
+.songs2{
+    margin-top: 40px;
+    width: 65%;
+    height: 400px;
+  margin-left: 16%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+ 
+}
+.songs3{
+    margin-top: 90px;
+    width: 65%;
+    height: 700px;
+   margin-left: 16%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+ 
+}
+.mirmengjesi{
+   
+width: 200px;
+height: 200px;
+background-image: url(images/miremengjes.jpg);
+background-size: cover;
+}
+.lufthansa{
+   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/lufthansa.jpg);
+    background-size: cover;
+    background-position-x: right;
+    }
+.signal{
+   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/signal.jpg);
+    background-size: cover;
+    background-position-x: right;
+        }
+
+.pode{
+   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/PODE.jpg);
+    background-size: cover;
+    background-position-x: right;
+     }  
+ .benz{
+   
+    width: 200px;
+     height: 200px;
+    background-image: url(images/benz.jpg);
+    background-size: cover;
+    background-position-x:right;
+        }     
+    .cadillac{
+   
+     width: 200px;
+     height: 200px;
+     background-image: url(images/cadillac.jpg);
+     background-size: cover;
+     background-position-x: right;
+                }  
+                
+    .boss{
+   
+     width: 200px;
+      height: 200px;
+    background-image: url(images/boss.jpg);
+     background-size: cover;
+    background-position-x: right;
+          }     
+    .friends{
+                   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/friends.jpg);
+    background-size: cover;
+    background-position-x: right;
+                 }    
+    .plata{
+   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/plata.jpg);
+    background-size: cover;
+    background-position-x: right;
+          }     
+    .plus{
+                                   
+    width: 200px;
+    height: 200px;
+    background-image: url(images/+18.jpg);
+    background-size: cover;
+    background-position-x: right;
+                 } 
+                 
+.lie{
+   
+ width: 200px;
+ height: 200px;
+background-image: url(images/lie.jpg);
+ background-size: cover;
+          }
+ .ok{
+                    
+ width: 200px;
+ height: 200px;
+ background-image: url(images/ok.jpg);
+ background-size: cover;
+background-position-x: right;
+            }
+.hajt{
+                       
+width: 200px;
+height: 200px;
+background-image: url(images/hajt.jpg);
+background-size: cover;
+ background-position-x:left;
+           }
+                    
+ .shpirt{
+                       
+ width: 200px;
+height: 200px;
+background-image: url(images/shpirt.jpg);
+ background-size: cover;
+background-position-x: right;
+ }  
+.provu{
+                       
+ width: 200px;
+ height: 200px;
+background-image: url(images/provu.jpg);
+ background-size: cover;
+background-position-x: right;
+     } 
+.kur{
+                       
+width: 200px;
+height: 200px;
+background-image: url(images/kur.jpg);
+background-size: cover;
+background-position-x: right;
+            } 
+.miss{
+                       
+ width: 200px;
+ height: 200px;
+background-image: url(images/miss.jpg);
+background-size: cover;
+background-position-x: right;
+    }          
+.kast{
+                       
+ width: 200px;
+ height: 200px;
+background-image: url(images/kast.jpg);
+ background-size: cover;
+background-position-x: right;
+   } 
+.von{
+                       
+width: 200px;
+height: 200px;
+background-image: url(images/von.jpg);
+background-size: cover;
+background-position-x: right;
+            }       
+.kampion{
+                       
+ width: 200px;
+ height: 200px;
+ background-image: url(images/kampion.jpg);
+background-size: cover;
+background-position-x: right;
+                            }                                     
+.pr{
+    display: flex;
+    
+    line-height: 25px;
+    align-content:center;
+   margin-top: 210px;
+}
